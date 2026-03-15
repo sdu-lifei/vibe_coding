@@ -1,0 +1,16 @@
+{
+  "cookie": "b-user-id=072ec40c-88d8-6aee-95b8-ffbe49d4327a; b-user-id=072ec40c-88d8-6aee-95b8-ffbe49d4327a; __wpkreporterwid_=b3ab869c-bc64-491d-2fc4-b0ffc061c180; _UP_A4A_11_=wb9cc1bbfec14450ac247e2f5a49f8ac; __itrace_wid=b2def9cf-469a-4009-87de-83df258a9963; isg=BGVlCKQ1YavLaIUT6tCxFmmjdCGfohk0qbKZ5GdI9ByPfoDwL_ewAPxdDPII2THs; tfstk=gX4mVofP4ooftnTXm10fD-7zEbS-IqgsFRLtBVHN4YkSBsNT_V8aB53xbtNTEAkzKjRVGf-iIXeEQs1fn8fgH5Tt3xUtScyKucZxBxHiS5whw9QdJSNj5cWdpwI-pzzIoj8Z3x5ZzfG6g_nVu7m-WVWdpaKJam6x7RHWS5nzaYGi_fkaQ4JrMYl2bfyZU0lE9KuZ7R5ozjGwQnowu38rtYkZ7Vyaa_csUjuZ7RPPZfMgiIkQ7lzPQ5jWNiuBxOhqmvPqEe27rj8ZIwM27Fzoi7DTgB8w7zcmmz-sbKvrDlPIArFOSUgYtuursP1ejAm3br3zuT7EVcravcqJ3seUI7yskz5w0vrYH4z4xC8aZqDoXjmXnTDUl7zIz0QFt7z7HSau6C7ZwJHzGruG86gmuxuoNPBWuAqzbrnj5KWiCzVzuljPi3-eEiLsa1UyfhiqNbDLOG1QPKOkLn1lZHKs0bGnp_fkfhiqNbDdZ_xICmlStvC..; ctoken=BGw54TABmMCuqTuYQRjcCMT6; grey-id=73332714-8ff2-5a31-1e7d-18b0ae1b78e7; grey-id.sig=ekh212Am7L2sGUE4Y-V8-z26uA71tU5clEgNX-WHiQc; isQuark=true; isQuark.sig=hUgqObykqFom5Y09bll94T1sS9abT1X-4Df_lzgl8nM; _UP_F7E_8D_=uKSfNsJ17IdpGAh1gHbI0EPwKLOVbxJPcg0RzQPI6KmBtV6ZMgPh38l93pgubgHDQqhaZ2Sfc0qv%2BRantbfg1mWGAUpRMP4RqXP78Wvu%2FCfvkWWGc5NhCTV71tGOIGgDBR3%2Bu6%2Fjj47yMOAfKj2dX2Quc61yV429djkhOclrgipqYAbrjqRo9YuUE9%2Fs5crDEn21dZLBeV%2BGS6RhoU1EnAislyN%2BzthhZvlj6t9F9dhEAMHp%2BiRp6SU1VZu4DtwRoAg3J36dS9aj1m9P204NQdNf5Nyo3ldtw6TWtrcg0yJducQVbH%2BT5yM6TQ0ySWQ88mFyMhj2VouQ%2B%2BFKM%2B0tL1ggY93VJqD%2BguZ2Gmw5X%2FVXG5%2BATr9eEKxIvk7CLNVTZPG%2BMXyVR0GjxobkrXAZ3eIMTE7RyZru; _UP_D_=pc; __pus=28c2976b14dd7f86e48a877c96039a0bAARav7q/UVsb9kPDMySwHvbndcgiLyQjCEF4XxNbHAdLNYysjgfAPftwfgYAD6MukKL52uerKTfuU2ZKMFKULKvl; __kp=d9162270-e974-11f0-b7c5-59da89efff0d; __kps=AARzHdCuhL/9nimd1rjKKteZ; __ktd=wLSv1DgdkLNDzMcOsov1iQ==; __uid=AARzHdCuhL/9nimd1rjKKteZ; web-grey-id=d6da1d5e-5f4c-80cd-d1a5-990e7d7d1d0e; web-grey-id.sig=4YsJFgJnV8XeKJKVNa_pZK-SP9OtmgJVf93vjAdHuXI; __puus=6fb9cf56f3fe2e991ee3a3f09600dc7aAAR+Vh8xxiZg52EKlwpW8WNvM8d54M3hRNLwscLW7fHumZQBzHnzet/9hPIFf2uAYGabaHwscjTt0ZQU1EfL9JNHagAA6kpY7ium5sX2hanIUGN+FRTc2O3HCuzjTYvhLIlZxinDvFx/97iTg1iWTz2ujweRzUdkGWoNqwoqiHTHfvRv+PvazyaMIpHRv/IxsjRrlbKV7SfCU002kIeqBun+",
+  "output_file": "output.json",
+  "log_file": "quark_share.log",
+  "delay_between_requests": 0,
+  "max_retries": 1,
+  "timeout": 30,
+  "max_depth": 10,
+  "checkpoint_file": "checkpoint.pkl",
+  "enable_checkpoint": true,
+  "auto_save_interval": 10,
+  "batch_size": 10,
+  "target_folder": "res_to_share",
+  "process_leaf_folders": true,
+  "process_files": false
+}

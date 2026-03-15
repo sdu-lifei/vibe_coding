@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.log
+checkpoint.pkl
+ppt_previews/
+quark_share.log
+output-*.json
+output.json
+_backup_*/
+python313/
+*.png
+!reference_preview.png
